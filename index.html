@@ -87,9 +87,9 @@
 
         /* rank-based backgrounds */
         .album.first_color, .game.first_color, .movie.first_color {
-              background: #d19e1d;
-background: -webkit-linear-gradient(180deg, #d19e1d 0%, #ffd86e 50%, #e3a812 100%);
-background: linear-gradient(180deg, #d19e1d 0%, #ffd86e 50%, #e3a812 100%);
+            background: #d19e1d;
+            background: -webkit-linear-gradient(180deg, #d19e1d 0%, #ffd86e 50%, #e3a812 100%);
+            background: linear-gradient(180deg, #d19e1d 0%, #ffd86e 50%, #e3a812 100%);
         }
         
         .album.second_color, .game.second_color, .movie.second_color {
@@ -103,8 +103,8 @@ background: linear-gradient(180deg, #d19e1d 0%, #ffd86e 50%, #e3a812 100%);
         .album.first_color h3,.album.first_color p {
             background-image: linear-gradient(
                 170deg,
-                rgb(29, 29, 28),
-                rgb(41, 97, 5)
+                rgb(0, 0, 0),
+                rgb(27, 84, 110)
                 );
             -webkit-background-clip: text;
             background-clip: text; 
@@ -594,6 +594,7 @@ let albums = [
 ]
     
 let games = [
+    { mmr: "1.5", name: "Forsworn", image: "img/games/forsworn.webp", rank: "1", year: "2026"},
     { mmr: "1.14", name: "BABBDI", image: "img/games/babbdi.webp", rank: "2", year: "2022"},
     { mmr: "44", name: "Tomb Raider III", image: "img/games/tr3.webp", rank: "3", year: "1998"},
     { mmr: "1.035", name:"Scratches:<br>Director's Cut", image: "img/games/scratches.webp", rank: "2", year: "2006"},
@@ -627,7 +628,7 @@ let games = [
     { mmr: "1.28", name: "Half-Life 2", image: "img/games/half_life_2.webp", rank: "2", year: "2004"},
     { mmr: "1.60", name: "Baldur's Gate II:<br> Enhanced Edition", image: "img/games/bg2_en.webp", rank: "1", year: "2000"},
     { mmr: "1.24", name: "Hitman 2:<br> Silent Assassin", image: "img/games/hitman_2__br__silent_assassin.webp", rank: "2", year: "2002"},
-    { mmr: "1.54", name: "XIII", image: "img/games/xiii_vert.webp", rank: "1", year: "2003"},
+    { mmr: "1.41", name: "XIII", image: "img/games/xiii_vert.webp", rank: "1", year: "2003"},
     { mmr: "1.59", name: "Hitman 3:<br> Contracts", image: "img/games/hitman_3__br__contracts.webp", rank: "1", year: "2004"},
     { mmr: "1.83", name: "Arcanum:<br> Of Steamworks and Magick Obscura", image: "img/games/arcanum__br__of_steamworks_and_magick_obscura.webp", rank: "1", year: "2001"},
     { mmr: "1.335", name: "Deus Ex", image: "img/games/deus_ex.webp", rank: "2", year: "2000"},
